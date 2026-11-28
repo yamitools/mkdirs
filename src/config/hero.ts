@@ -2,14 +2,14 @@ import type { HeroConfig } from "@/types";
 
 export const heroConfig: HeroConfig = {
   title: {
-    first: "The Best",
-    second: "Directory Website Template",
+    first: "Discover the Best",
+    second: "AI Tools and Softwares",
   },
   subtitle:
-    "This is a demo directory website built with Mkdirs",
+    "A curated directory of AI tools and softwares that actually work.",
   label: {
-    text: "Introducing Mkdirs on",
-    href: "https://x.com/javayhu",
+    text: "Built by YamiTools",
+    href: "https://x.com/yamitools",
     icon: "twitter",
   },
 };
